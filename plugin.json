@@ -1,0 +1,64 @@
+{
+  "abi": 1,
+  "id": "ibroadcast",
+  "name": "iBroadcast",
+  "version": "1.0.0",
+  "description": "iBroadcast music provider for cliamp",
+  "permissions": [
+    "provider",
+    "http",
+    "credentials",
+    "browser"
+  ],
+  "commands": [
+    "check"
+  ],
+  "provider": {
+    "features": [
+      "search",
+      "artists",
+      "albums",
+      "refresh",
+      "auth",
+      "resolve",
+      "artwork"
+    ],
+    "legacy_prefix": "ibroadcast://track/",
+    "album_sort": [
+      {
+        "id": "alphabeticalByArtist",
+        "name": "By Artist"
+      },
+      {
+        "id": "alphabeticalByName",
+        "name": "By Name"
+      },
+      {
+        "id": "newest",
+        "name": "Recently Added"
+      },
+      {
+        "id": "byYear",
+        "name": "By Year"
+      }
+    ]
+  },
+  "fields": [
+    {
+      "key": "client_id",
+      "label": "Client id"
+    },
+    {
+      "key": "client_secret",
+      "label": "Client secret",
+      "secret": true
+    },
+    {
+      "key": "bitrate",
+      "label": "Bitrate"
+    }
+  ],
+  "events": [
+    "app.quit"
+  ]
+}
