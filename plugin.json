@@ -2,8 +2,8 @@
   "abi": 1,
   "id": "ibroadcast",
   "name": "iBroadcast",
-  "version": "1.0.0",
-  "description": "iBroadcast music provider for cliamp",
+  "version": "1.1.0",
+  "description": "Stream the music you uploaded to iBroadcast.",
   "permissions": [
     "provider",
     "http",
@@ -46,7 +46,7 @@
   "fields": [
     {
       "key": "client_id",
-      "label": "Client id"
+      "label": "Client ID"
     },
     {
       "key": "client_secret",
@@ -55,7 +55,7 @@
     },
     {
       "key": "bitrate",
-      "label": "Bitrate"
+      "label": "Stream quality"
     }
   ],
   "events": [

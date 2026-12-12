@@ -1,0 +1,29 @@
+{
+  "intro": "Stream the music you uploaded to iBroadcast.",
+  "needs": [
+    "An iBroadcast app with the Device Code grant"
+  ],
+  "next": "Open iBroadcast and press Enter to sign in. Approve the device code in your browser.",
+  "fields": {
+    "client_id": {
+      "help": "Create an app at media.ibroadcast.com under Apps, then Developer.",
+      "required": true
+    },
+    "client_secret": {
+      "help": "Optional. Enter this only if your application requires a secret."
+    },
+    "bitrate": {
+      "help": "Use 128 kbps for a standard account. Higher bitrates require Premium.",
+      "default": "128",
+      "choices": [
+        "96",
+        "128",
+        "192",
+        "256",
+        "320",
+        "original"
+      ]
+    }
+  },
+  "shortcut": "I"
+}
